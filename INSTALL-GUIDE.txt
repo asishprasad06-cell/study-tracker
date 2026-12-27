@@ -1,0 +1,20 @@
+19-DAY ELECTRICAL CHALLENGE (28 DEC 2026 – 15 JAN 2027)
+GITHUB PAGES UPDATE / PHONE INSTALL GUIDE
+
+AAPKE EXISTING GITHUB REPO (asishprasad06-cell/study-tracker) MEIN UPDATE KAISE KAREIN:
+1. Is ZIP folder ko extract (unzip) karo.
+2. GitHub repo kholo: github.com/asishprasad06-cell/study-tracker
+3. Upar "Add file" -> "Upload files" pe click karo.
+4. Extracted folder ki saari 6 files (index.html, manifest.json, sw.js, icon-192.png, icon-512.png, INSTALL-GUIDE.txt) drag-and-drop karo (purani files automatically replace ho jayengi).
+5. Neeche green "Commit changes" button dabao.
+6. 1-2 minute wait karke phone pe apna live link open karo:
+   https://asishprasad06-cell.github.io/study-tracker/
+   Ek baar refresh karo -> Naya 19-Day Challenge app load ho jayega!
+
+PHONE MEIN APP ICON LAGANE KE LIYE:
+- Android Chrome: 3 dots (⋮) -> "Install app" / "Add to Home screen"
+- iPhone Safari: Share icon -> "Add to Home Screen"
+
+DIRECT OFFLINE USE (bina GitHub ke):
+- "19-Day-Study-Challenge-App.html" ko seedha phone ke Chrome/Browser me open karo.
+- Bina internet ke 100% chalegi aur progress save rahega.
